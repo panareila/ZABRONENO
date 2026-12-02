@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Студия оклейки автомобилей защитной плёнкой: комплексы защиты, цены в BYN, наши работы и контакты.">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>ZABRONENO</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=PT+Serif:wght@400;700&family=Lobster&display=swap">
+<style id="css">
+/* Layout: minimal monochrome bands — hero, complexes grid, works, contacts. One accent: violet, only for protected zones */
+:root{
+  --bg:#F3EAD7; --surface:#FBF6EA; --ink:#2A2018; --muted:#76664F; --line:#DCCBAA;
+  --accent:#B8372B; --accent-ink:#FFF8EC; --free:#2F7D6E; --free-bg:#DCEBE3; --busy:#A89A85;
+  --mustard:#D9A23A; --mint:#7FB7A4; --cherry:#B8372B;
+  --sheen1:#FBF6EA; --sheen2:#FBF6EA; --carbg:#EFE2C8; --carbody:#FFFFFF; --seam:#C4C4C8; --glass:#1E2226; --glass2:#4A5056; --tyre:#17181A; --carshadow:rgba(70,45,20,.28); --carshine:.5; --led:#9A9AA0; --lamp1:#E9EEF2; --lamp2:#B9C3CB; --carspec:.55; --hardshadow:rgba(42,32,24,.12); --zone:#E0861A; --zone-ink:#2A1805; --danger:#B4321F; --danger-bg:#FBEAE6; --danger-ink:#FFFFFF;
+  --f-display:"Playfair Display",Georgia,"Times New Roman",serif;
+  --f-body:"PT Serif",Georgia,"Times New Roman",serif;
+  --f-mono:"PT Serif",Georgia,serif;
+  --f-script:"Lobster","Brush Script MT",cursive;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1D1813; --surface:#271F18; --ink:#F3E8D3; --muted:#B9A88C; --line:#40352A;
+  --accent:#E2584A; --accent-ink:#1D1813; --free:#5FBFA8; --free-bg:#18302A; --busy:#5E5345;
+  --mustard:#E8B556; --mint:#8FC7B4; --cherry:#E2584A;
+  --sheen1:#271F18; --sheen2:#271F18; --carbg:#231C16; --carbody:#2E2F33; --seam:#4A4B50; --glass:#08090A; --glass2:#2A2C30; --tyre:#040405; --carshadow:rgba(0,0,0,.6); --carshine:.08; --led:#D8D8DC; --lamp1:#7E8790; --lamp2:#3B4148; --carspec:.18; --hardshadow:rgba(0,0,0,.5); --zone:#F2A33A; --zone-ink:#2A1805; --danger:#F08A78; --danger-bg:#3A1A15; --danger-ink:#2A0E09; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1D1813; --surface:#271F18; --ink:#F3E8D3; --muted:#B9A88C; --line:#40352A;
+  --accent:#E2584A; --accent-ink:#1D1813; --free:#5FBFA8; --free-bg:#18302A; --busy:#5E5345;
+  --mustard:#E8B556; --mint:#8FC7B4; --cherry:#E2584A;
+  --sheen1:#271F18; --sheen2:#271F18; --carbg:#231C16; --carbody:#2E2F33; --seam:#4A4B50; --glass:#08090A; --glass2:#2A2C30; --tyre:#040405; --carshadow:rgba(0,0,0,.6); --carshine:.08; --led:#D8D8DC; --lamp1:#7E8790; --lamp2:#3B4148; --carspec:.18; --hardshadow:rgba(0,0,0,.5); --zone:#F2A33A; --zone-ink:#2A1805; --danger:#F08A78; --danger-bg:#3A1A15; --danger-ink:#2A0E09; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:56px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.1;letter-spacing:-.02em}
+h2{font-size:clamp(26px,4vw,38px);font-weight:600}
+.eyebrow{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.head{display:flex;flex-direction:column;gap:8px;margin-bottom:28px}
+.head p{margin:0;color:var(--muted);max-width:60ch}
+a{color:var(--accent)}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* top bar */
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:18px;flex-wrap:wrap}
+.logo{font-family:var(--f-display);font-weight:700;font-size:17px;letter-spacing:.08em}
+.bar nav{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.bar nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:14px}
+.bar nav a:hover,.bar nav a.on{color:var(--ink)}
+
+/* hero: plain sheet, type does the work */
+.hero{position:relative;padding-block:clamp(40px,8vw,96px) clamp(32px,6vw,72px);display:grid;gap:26px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(34px,6.4vw,68px);font-weight:600;max-width:15ch}
+.hero p{margin:0;font-size:18px;max-width:52ch;color:var(--muted)}
+.facts{display:flex;gap:40px;flex-wrap:wrap;font-size:13px;padding-top:6px}
+.facts b{display:block;font-family:var(--f-display);font-size:20px;font-weight:600;color:var(--ink);letter-spacing:-.01em}
+.facts span{color:var(--muted)}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);text-decoration:none;font-weight:600;cursor:pointer;font-size:15px}
+.btn:hover{border-color:var(--ink)}
+.btn.primary:hover{opacity:.88}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.small{padding:7px 14px;font-size:13px}
+.btn[disabled]{opacity:.5;cursor:default}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.svc h3{font-size:19px;font-weight:600}
+.svc p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.svc .meta{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1px dashed var(--line);padding-top:12px;flex-wrap:wrap}
+.price{font-family:var(--f-display);font-weight:600;font-size:17px;font-variant-numeric:tabular-nums;color:var(--ink)}
+.dur{font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+
+/* schedule */
+.legend{display:flex;gap:16px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.day{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.day h3{font-family:var(--f-body);font-weight:700;font-size:15px;text-transform:capitalize}
+.day .count{font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--f-mono);font-size:14px;padding:6px 12px;border-radius:8px;border:1px solid var(--free);background:var(--free-bg);color:var(--free);cursor:pointer;font-variant-numeric:tabular-nums}
+.chip:hover{filter:brightness(1.05)}
+.chip.busy{border-color:var(--line);background:transparent;color:var(--busy);text-decoration:line-through;cursor:default}
+.chip.sel{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:14px;padding:24px;color:var(--muted)}
+.picked{margin-top:20px;background:var(--surface);border:2px solid var(--accent);border-radius:14px;padding:20px;display:grid;gap:12px}
+.picked strong{font-family:var(--f-display);font-size:18px}
+.picked p{margin:0;color:var(--muted);font-size:14px}
+
+/* contacts */
+footer{border-top:1px solid var(--line);padding-block:40px}
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.contacts .k{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.contacts .v{font-weight:700;font-size:17px;user-select:all}
+.socials{display:flex;flex-wrap:wrap;gap:10px}
+.copy{background:none;border:0;color:var(--accent);cursor:pointer;font-size:13px;padding:0;margin-left:8px}
+
+/* owner editing */
+.ownerbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--accent);color:var(--accent-ink)}
+.ownerbar .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:10px}
+.ownerbar .btn{background:var(--accent-ink);color:var(--accent);border-color:var(--accent-ink)}
+.ownerbar .btn.ghost{background:transparent;color:var(--accent-ink)}
+.edit-tag{font-size:12px;color:var(--muted)}
+.ed-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ed-chip{display:inline-flex;align-items:center;gap:10px;font-family:var(--f-mono);font-size:14px;font-weight:500;border:1px solid var(--line);border-radius:10px;padding:4px 4px 4px 12px;background:var(--free-bg)}
+.ed-chip.free{border-color:var(--free);color:var(--free)}
+.ed-chip.busy{color:var(--busy)}
+.ed-chip button{border:1px solid var(--danger);background:var(--danger-bg);color:var(--danger);border-radius:7px;cursor:pointer;padding:4px 10px;font-family:var(--f-body);font-size:12px;font-weight:700}
+.ed-chip button:hover{background:var(--danger);color:var(--danger-ink)}
+select.f{width:auto;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-family:var(--f-mono);font-size:14px}
+input.f,textarea.f{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-width:0}
+input[type=time].f{width:auto}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.form label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
+.svc.ed{gap:8px}
+.status{font-size:14px}
+
+/* consultation dialog */
+.modal{position:fixed;inset:0;z-index:20;background:rgba(5,10,14,.55);display:flex;align-items:center;justify-content:center;
+  padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));overflow-y:auto}
+.panel{position:relative;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:18px;width:100%;max-width:480px;padding:28px;display:grid;gap:14px;margin:auto}
+.panel h2{font-size:22px;padding-right:36px}
+.panel .lead{margin:0;color:var(--muted);font-size:15px}
+.panel .x{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:14px}
+.btn.wide{justify-content:center;width:100%}
+.or{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.or::before,.or::after{content:"";flex:1;border-top:1px solid var(--line)}
+.cform{display:grid;gap:10px}
+.cform label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
+.err{margin:0;color:#C2412D;font-size:13px;min-height:1em}
+.sent{display:grid;gap:10px}
+.sent strong{font-family:var(--f-display);font-size:17px}
+.sent p,.panel .small{margin:0;color:var(--muted);font-size:14px}
+/* booking confirmation */
+.ed-chip{flex-wrap:wrap}
+.ed-chip button.ok{border-color:var(--accent);background:transparent;color:var(--accent)}
+.ed-chip button.ok:hover{background:var(--accent);color:var(--accent-ink)}
+.ed-chip.busy{background:var(--bg);border-color:var(--line);color:var(--muted)}
+.conf{display:grid;gap:8px;border-top:1px dashed var(--line);padding-top:10px}
+.conf label{display:grid;gap:4px;font-size:12px;color:var(--muted)}
+.picked .cform{max-width:520px}
+.code{font-family:var(--f-display);font-size:28px;letter-spacing:.06em;color:var(--accent);user-select:all}
+.check{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:10px;max-width:560px}
+.check h3{font-size:17px}
+.check form{display:flex;gap:8px;flex-wrap:wrap}
+.check form .f{flex:1;min-width:160px;width:auto}
+.check p{margin:0}
+.chk-ok{color:var(--free);font-weight:700}
+.chk-wait{color:var(--muted)}
+
+.reqbox{background:var(--surface);border:1px solid var(--accent);border-radius:14px;padding:16px;display:grid;gap:10px;margin-bottom:16px}
+.reqbox strong{font-size:16px}
+.reqbox p{margin:0}
+.req-item{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:1px dashed var(--line);padding-top:8px;font-size:14px}
+.req-item .warn{color:var(--danger);font-size:12px}
+.req-item .btn-del{margin-left:0}
+.conf .cphone{font-size:14px;color:var(--ink)}
+
+/* complexes */
+.services{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.svc{overflow:hidden}
+.car{display:block;width:calc(100% + 44px);max-width:none;margin:-22px -22px 4px;padding:10px 7%;background:var(--carbg);border-bottom:1px solid var(--line)}
+.car .cshadow{fill:var(--carshadow)}
+.car .tyres rect{fill:#121315}
+.car .edge{fill:none;stroke:#5F8577;stroke-width:1.6}
+.car .sglass{fill:#15191D}
+.car .rrefl{fill:#fff;opacity:.35}
+.car .rrefl.soft{opacity:.06}
+.car .rail{fill:none;stroke:#B9B2A2;stroke-width:4;stroke-linecap:round}
+.car .dash{fill:#050607;opacity:.9}
+.car .swheel{fill:none;stroke:#3C444B;stroke-width:4}
+.car .screen{fill:#2D5677;opacity:.8}
+.car .grefl{fill:#fff;opacity:.14}
+.car .grefl.soft{opacity:.07}
+.car .wframe{fill:none;stroke:#0B0D0F;stroke-width:5}
+.car .crease{fill:none;stroke:#93BAAA;stroke-width:2;stroke-linecap:round}
+.car .nozzle{fill:#5B636A}
+.car .seam{fill:none;stroke:#7FA595;stroke-width:2}
+.car .handle{fill:#E8ECEF;stroke:#9AA3AB;stroke-width:1.2}
+.car .mirror{fill:#F1E9D8;stroke:#9D937E;stroke-width:1.2}
+.car .mglass{fill:#2E353C}
+.car .lamp{fill:#DDE3E8;stroke:#8E98A1;stroke-width:1.2}
+.car .led{fill:none;stroke:#FFFFFF;stroke-width:4;stroke-linecap:round}
+.car .tail{stroke:#4A0B08;stroke-width:1}
+.car .tailbar{fill:none;stroke:#D8261C;stroke-width:5;stroke-linecap:round}
+.car .z{fill:transparent;stroke:none}
+.car .z.on{fill:var(--zone);fill-opacity:.45;stroke:var(--zone);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.car .z.pk{cursor:pointer}
+.car .z.pk:hover{fill:var(--zone);fill-opacity:.2}
+.car .z.pk.on:hover{fill-opacity:.6}
+.zchips{display:flex;flex-wrap:wrap;gap:6px}
+.zchip{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:5px 12px;font-size:13px;cursor:pointer}
+.zchip.on{background:var(--zone);border-color:var(--zone);color:var(--zone-ink)}
+.svc .btn[disabled]{opacity:.45}
+.zedit{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}
+.zedit legend{font-size:12px;color:var(--muted);padding:0 4px}
+.zedit label{display:inline-flex;gap:4px;align-items:center;cursor:pointer}
+.zedit .zpick{flex-basis:100%;font-weight:700;margin-top:4px}
+.svc-img{display:block;width:calc(100% + 44px);max-width:none;margin:-22px -22px 4px;aspect-ratio:6/5;object-fit:cover;background:#F8F8F8;border-bottom:1px solid var(--line)}
+.svc-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px 12px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.svc .lt{flex:none;font-size:14px;font-weight:600;color:var(--ink)}
+.inc{margin:0;padding:0;list-style:none;display:grid;gap:7px;flex:1;align-content:start}
+.inc li{position:relative;padding-left:18px;font-size:15px}
+.inc li::before{content:"";position:absolute;left:0;top:.78em;width:8px;height:1.5px;background:var(--muted)}
+.inc small{display:block;color:var(--muted);font-size:13px;line-height:1.4}
+.svc .gift{flex:none;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:8px 12px;font-size:13px;font-weight:500}
+.svc .note{flex:none;font-size:14px;color:var(--muted)}
+
+/* works gallery */
+a.logo{color:var(--ink);text-decoration:none}
+.bar nav a.on{color:var(--accent)}
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.work{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.work img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--sheen1)}
+.wimg{display:block;padding:0;border:0;background:none;cursor:zoom-in;width:100%}
+.work figcaption{padding:14px 16px;display:grid;gap:4px}
+.work figcaption strong{font-size:15px}
+.work figcaption span{color:var(--muted);font-size:14px}
+.work.ed{padding-bottom:12px;gap:8px}
+.work.ed>.f,.work.ed>.ed-row{margin:0 12px;width:calc(100% - 24px)}
+.btn-del{border:1px solid var(--danger);background:var(--danger-bg);color:var(--danger);border-radius:7px;cursor:pointer;padding:6px 12px;font-family:var(--f-body);font-size:13px;font-weight:700;margin-left:auto}
+.btn-del:hover{background:var(--danger);color:var(--danger-ink)}
+.more{margin-top:20px}
+.lb{position:relative;background:var(--surface);border-radius:16px;overflow:hidden;max-width:min(1100px,100%);width:100%;margin:auto;display:grid}
+.lb .lbmain{width:100%;max-height:72vh;object-fit:contain;background:#000}
+.lbthumbs{display:flex;gap:6px;overflow-x:auto;padding:0 16px 14px}
+.lbthumbs button{flex:0 0 64px;height:48px;padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;cursor:pointer;background:none}
+.lbthumbs button.on{border-color:var(--accent)}
+.lbthumbs img{display:block;width:100%;height:100%;object-fit:cover}
+.wimg{position:relative}
+.count-badge{position:absolute;right:10px;bottom:10px;background:var(--surface);color:var(--ink);font-family:var(--f-mono);font-size:12px;padding:3px 8px;border-radius:6px;border:1px solid var(--line)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:6px;padding:12px 12px 0}
+.thumb{position:relative;aspect-ratio:1;border-radius:8px;overflow:hidden;background:var(--sheen1);margin:0}
+.work .thumb img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
+.thumb .cover{position:absolute;left:4px;bottom:4px;font-size:10px;font-weight:700;background:var(--accent);color:var(--accent-ink);padding:1px 6px;border-radius:4px}
+.thumb .mini{position:absolute;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-size:10px;font-weight:700;border-radius:4px;padding:1px 5px;line-height:1.4}
+.thumb .mini.mk{left:4px;bottom:4px}
+.thumb .mini.del{top:4px;right:4px;border-color:var(--danger);background:var(--danger-bg);color:var(--danger);font-size:11px}
+.thumb .mini.del:hover{background:var(--danger);color:var(--danger-ink)}
+.thumb.add{display:flex;align-items:center;justify-content:center;border:1px dashed var(--accent);background:transparent;cursor:pointer;color:var(--accent);font-weight:700;font-size:13px}
+.lb .x{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);cursor:pointer}
+.lbcap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;flex-wrap:wrap}
+.lbcap span{color:var(--muted)}
+.upload{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:20px}
+@media (prefers-reduced-motion:no-preference){.chip,.btn{transition:background .15s,border-color .15s,color .15s}}
+/* ===== retro minimal skin: cream paper, serif type, one red accent ===== */
+body{background:var(--bg)}
+h1,h2,h3{font-family:var(--f-display);letter-spacing:0}
+h2{font-weight:700;font-size:clamp(28px,4.2vw,40px)}
+.eyebrow{font-family:var(--f-body);text-transform:uppercase;letter-spacing:.2em;font-size:11.5px;font-weight:700;color:var(--accent)}
+.stripes{display:flex;flex-direction:column;gap:3px;width:84px}
+.stripes i{display:block;height:3px;border-radius:2px}
+.stripes i:nth-child(1){background:var(--cherry)}.stripes i:nth-child(2){background:var(--mustard)}.stripes i:nth-child(3){background:var(--mint)}
+.logo{font-family:var(--f-script);font-weight:400;font-size:27px;letter-spacing:.01em;color:var(--accent)}
+a.logo{color:var(--accent)}
+.bar{border-bottom:1px solid var(--line)}
+.bar nav a{font-family:var(--f-body);text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:700;color:var(--muted)}
+.bar nav a:hover{color:var(--ink)}
+.hero{border-bottom:1px solid var(--line)}
+.hero h1{font-weight:800;font-size:clamp(34px,6vw,64px);line-height:1.06;max-width:14ch}
+.hero p{font-size:18px}
+.facts{gap:36px}
+.facts>div{border-top:1px solid var(--ink);padding-top:10px;min-width:120px}
+.facts b{font-family:var(--f-display);font-weight:700;font-size:19px}
+.btn{font-family:var(--f-body);border:1.5px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);font-weight:700;letter-spacing:.02em;transition:background .15s,color .15s}
+.btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{background:var(--ink);border-color:var(--ink);color:var(--bg);opacity:1}
+.svc,.work{border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.svc h3{font-family:var(--f-display);font-weight:700;font-size:21px}
+.price{font-family:var(--f-display);font-weight:700;font-size:17px;color:var(--accent)}
+.svc-top{border-bottom:1px solid var(--line)}
+.svc .lt{font-family:var(--f-body);font-weight:700}
+.inc li::before{width:5px;height:5px;top:.62em;border-radius:50%;background:var(--accent)}
+.svc .gift{border:1px solid var(--line);color:var(--ink);background:var(--bg);font-weight:400;font-style:italic}
+.car{border-bottom:1px solid var(--line)}
+.zchip{border:1px solid var(--line);border-radius:999px;background:transparent}
+.zchip.on{border-color:var(--zone)}
+.head p{font-size:16.5px}
+footer{border-top:1px solid var(--line)}
+.contacts .k{font-family:var(--f-body);text-transform:uppercase;letter-spacing:.16em;font-size:11.5px;font-weight:700;color:var(--muted)}
+.contacts .v{font-family:var(--f-display);font-weight:700}
+.panel{border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.18)}
+.panel h2{font-weight:700}
+.empty{border:1px dashed var(--line);border-radius:14px}
+input.f,textarea.f,select.f{border:1px solid var(--line)}
+h1,h2,h3,.price,.facts b,.contacts .v{font-variant-numeric:lining-nums tabular-nums}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script type="application/json" id="state">{"studio":{"name":"ZABRONENO","tagline":"Оклейка автомобилей прозрачной глянцевой полиуретановой плёнкой Spectroll PREMIUM. Защищаем кузов от сколов, песка и царапин, сохраняя заводской цвет и блеск.","address":"г. Минск, ул. Петруся Бровки, 30/5","hours":"Ежедневно 10:00–20:00","phone":"+375 44 7811900","instagram":"https://www.instagram.com/zabroneno_ppf/","formUrl":"","film":"Spectroll PREMIUM"},"services":[{"name":"Комплекс 01","price":"от 1 200 BYN","listTitle":"В комплекс входят:","items":["передняя оптика","капот целиком","рамка лобового стекла (стойки вдоль лобового стекла и полоска на крышу до люка)","внутренние порожки","зона выгрузки багажника (при наличии)"],"gift":"Канты дверей и зоны под ручками — в подарок","note":"Базовая защита основных зон риска.","img":"","zones":["optics","hood","pillars","sills","trunk"],"pick":false},{"name":"Комплекс 02","price":"от 1 800 BYN","listTitle":"В комплекс входят:","items":["передняя оптика","капот целиком","рамка лобового стекла (стойки вдоль лобового стекла и полоска на крышу до люка)","внутренние порожки","зона выгрузки багажника (при наличии)","передние крылья целиком","корпуса зеркал"],"gift":"Канты дверей и зоны под ручками — в подарок","note":"Больше защиты для передней части автомобиля.","img":"","zones":["optics","hood","pillars","sills","trunk","fenders","mirrors"],"pick":false},{"name":"Комплекс 03","price":"от 2 300 BYN","listTitle":"В комплекс входят:","items":["передняя оптика","капот целиком","рамка лобового стекла (стойки вдоль лобового стекла и полоска на крышу до люка)","внутренние порожки","зона выгрузки багажника (при наличии)","передние крылья целиком","корпуса зеркал","передний бампер"],"gift":"Канты дверей и зоны под ручками — в подарок","note":"Максимальная защита передней части автомобиля.","img":"","zones":["optics","hood","pillars","sills","trunk","fenders","mirrors","bumper"],"pick":false},{"name":"Полная оклейка кузова","price":"индивидуально","listTitle":"Защита всех окрашенных элементов автомобиля. Стоимость зависит от:","items":["марки и модели автомобиля","размера кузова","формы и сложности деталей","состояния поверхности"],"gift":"","note":"Подходит тем, кто хочет максимально сохранить кузов автомобиля.","img":"","zones":["bumper","hood","fenders","optics","pillars","roof","doors","sills","rfenders","trunklid","trunk","rbumper","mirrors"],"pick":false},{"name":"Соберите свой комплекс","price":"","listTitle":"Выберите зоны, которые хотите защитить:","items":["капот","бампер","оптика","крылья","зеркала","стойки и часть крыши","пороги","двери","зона багажника"],"gift":"","note":"Подберём оптимальный набор зон под ваш автомобиль и бюджет.","img":"","zones":["hood","bumper","optics","fenders","mirrors","pillars","sills","doors","trunk"],"pick":true}],"works":[],"slots":[]}</script>
+<script id="main">
+(function(){
+var FONTS='<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=PT+Serif:wght@400;700&family=Lobster&display=swap">';
+var RESET=':root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}';
+var STATE=JSON.parse(document.getElementById('state').textContent);
+var app=document.getElementById('app');
+var ARTIFACT=null, editing=false, draft=null, picked=null, status='';
+var consultOpen=false, consult={name:'',phone:'',car:'',time:''}, consultText='', consultErr='', focusNext=null;
+STATE.services=(STATE.services||[]).map(function(v){return svcNorm(v)});
+STATE.works=(STATE.works||[]).map(function(w){return {ids:w.ids?w.ids.slice():(w.id?[w.id]:[]),title:w.title||'',desc:w.desc||''}});
+var MCP=null, bookForm={name:'',phone:'',car:'',email:''}, bookCode=null, bookText='', bookErr='', chkCode='', chkRes=null;
+var confirmIdx=null, conf={code:'',email:'',name:'',phone:'',car:''}, confReq=null, confErr='', confBusy=false;
+var REQ_KEY='plenka-requests', REQS=[], reqText='', reqErr='';
+try{REQS=JSON.parse(localStorage.getItem(REQ_KEY)||'[]')||[]}catch(e){REQS=[]}
+var ASSETS=null, uploading=0, lb=null, view='main';
+
+function filmName(){return String((cur().studio||{}).film||"").trim()}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function tgUrl(st){var d=String(st.phone||'').replace(/\D/g,'');return d.length>=9?'https://t.me/+'+d:''}
+function safeUrl(u){u=String(u||'').trim();return /^https:\/\//.test(u)?u:''}
+function pad(n){return (n<10?'0':'')+n}
+function key(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+function parse(k){var p=k.split('-');return new Date(+p[0],p[1]-1,+p[2])}
+function label(k){return parse(k).toLocaleDateString('ru-RU',{weekday:'long',day:'numeric',month:'long'})}
+function today(){return key(new Date())}
+function fmtT(t){return t}
+function workHours(s){var m=String(s.studio.hours||'').match(/(\d{1,2})[:.]\d{2}\D+(\d{1,2})[:.]\d{2}/);if(!m)return null;var a=+m[1],b=+m[2];return (a<b&&b<=24)?[a,b]:null}
+function hourList(s){var w=workHours(s)||[0,24],out=[];for(var h=w[0];h<w[1];h++)out.push(pad(h));return out}
+function offHours(s,t){var w=workHours(s),h=+t.split(':')[0];return !!w&&(h<w[0]||h>=w[1])}
+function opts(list,sel){return list.map(function(v){return '<option value="'+v+'"'+(v===sel?' selected':'')+'>'+v+'</option>'}).join('')}
+function byTime(a,b){return (a.d+a.t)<(b.d+b.t)?-1:1}
+function cur(){return editing?draft:STATE}
+
+function socials(s,cls){
+  var out=[];
+  var tg=tgUrl(s), ig=safeUrl(s.instagram);
+  if(tg) out.push('<a class="btn '+cls+'" href="'+esc(tg)+'" target="_blank" rel="noopener">Telegram</a>');
+  if(ig) out.push('<a class="btn '+cls+'" href="'+esc(ig)+'" target="_blank" rel="noopener">Instagram</a>');
+  return out.join('');
+}
+
+function ownerBar(){
+  if(!ARTIFACT) return '';
+  if(!editing) return '<div class="ownerbar"><div class="wrap"><span>Вы владелец страницы. Клиенты этой панели не видят.</span><button class="btn small" data-act="edit">Редактировать сайт</button></div></div>';
+  return '<div class="ownerbar"><div class="wrap"><span class="status">'+esc(status||'Режим редактирования: меняйте услуги, работы и контакты')+'</span><span class="ed-row"><button class="btn small ghost" data-act="cancel">Отменить</button><button class="btn small" data-act="save">Сохранить и опубликовать</button></span></div></div>';
+}
+
+function topbar(s){
+  return '<div class="wrap"><div class="bar"><a class="logo" href="#home">'+esc(s.studio.name)+'</a><nav>'+
+    '<a href="#works">Наши работы</a><a href="#services">Комплексы</a><a href="#contacts">Контакты</a>'+
+    '<button class="btn small primary" data-act="consult">Получить консультацию</button></nav></div></div>';
+}
+
+function workCard(w,i,ed,n){
+  if(ed){
+    var th=w.ids.map(function(id,j){return '<div class="thumb"><img src="/_blob/'+esc(id)+'" alt="" loading="lazy">'+
+      (j===0?'<span class="cover">обложка</span>':'<button class="mini mk" data-act="pcover" data-i="'+i+'" data-j="'+j+'">сделать обложкой</button>')+
+      '<button class="mini del" data-act="pdel" data-i="'+i+'" data-j="'+j+'" aria-label="Удалить это фото">✕</button></div>'}).join('');
+    var add=ASSETS?'<label class="thumb add" for="w-file-'+i+'">+ фото</label><input type="file" id="w-file-'+i+'" data-wi="'+i+'" accept="image/*" multiple hidden>':'';
+    return '<div class="work ed"><div class="thumbs">'+th+add+'</div>'+(w.ids.length?'':'<p class="edit-tag" style="margin:0 12px">В этой работе нет фото, клиенты её не увидят.</p>')+
+    '<input class="f" id="w-title-'+i+'" data-w="'+i+'" data-k="title" value="'+esc(w.title)+'" placeholder="Автомобиль, например BMW X5 2023">'+
+    '<textarea class="f" id="w-desc-'+i+'" rows="2" data-w="'+i+'" data-k="desc" placeholder="Что сделали, например полная оклейка кузова">'+esc(w.desc)+'</textarea>'+
+    '<div class="ed-row"><button class="btn small" data-act="wleft" data-i="'+i+'" aria-label="Переместить раньше"'+(i===0?' disabled':'')+'>←</button>'+
+    '<button class="btn small" data-act="wright" data-i="'+i+'" aria-label="Переместить позже"'+(i===n-1?' disabled':'')+'>→</button>'+
+    '<button class="btn-del" data-act="delwork" data-i="'+i+'">удалить работу</button></div></div>';
+  }
+  var img='<img src="/_blob/'+esc(w.ids[0])+'" alt="'+esc(w.title||'Пример работы')+'" loading="lazy">';
+  return '<figure class="work"><button class="wimg" data-act="lb" data-i="'+i+'" aria-label="Открыть фото крупно">'+img+(w.ids.length>1?'<span class="count-badge">'+w.ids.length+' фото</span>':'')+'</button>'+
+    ((w.title||w.desc)?'<figcaption>'+(w.title?'<strong>'+esc(w.title)+'</strong>':'')+(w.desc?'<span>'+esc(w.desc)+'</span>':'')+'</figcaption>':'')+'</figure>';
+}
+
+function worksPage(s){
+  var ws=s.works, body, tools='';
+  if(editing){
+    tools='<div class="upload">'+(ASSETS?
+      '<label class="btn primary" for="w-file">+ Новая работа</label><input type="file" id="w-file" accept="image/*" multiple hidden><span class="edit-tag">Выберите все фото одной машины сразу: они станут одной работой. Добавить фото к готовой работе можно кнопкой «+ фото» в её карточке.</span>':
+      '<span class="edit-tag">Загрузка фото недоступна в этом окне. Откройте сайт в браузере на claude.ai.</span>')+'</div>';
+    body=ws.length?'<div class="works">'+ws.map(function(w,i){return workCard(w,i,true,ws.length)}).join('')+'</div>':'<div class="empty">Пока нет ни одной работы. Нажмите «+ Новая работа».</div>';
+  } else {
+    var ig=safeUrl(s.studio.instagram), shown=ws.some(function(w){return w.ids.length});
+    body=shown?'<div class="works">'+ws.map(function(w,i){return w.ids.length?workCard(w,i,false):''}).join('')+'</div>':
+      '<div class="empty">Скоро здесь появятся фотографии наших работ.'+(ig?' А пока их можно посмотреть в <a href="'+esc(ig)+'" target="_blank" rel="noopener">Instagram</a>.':'')+'</div>';
+  }
+  return '<section id="works"><div class="wrap"><div class="head"><span class="eyebrow">Портфолио</span><h2>Наши работы</h2><p>Автомобили, которые мы защитили прозрачной глянцевой плёнкой '+esc(filmName())+'. Нажмите на фото, чтобы рассмотреть его крупно.</p></div>'+tools+body+
+    '<div class="ctas more"><button class="btn primary" data-act="consult">Получить консультацию</button></div></div></section>';
+}
+
+function worksTeaser(s){
+  var idx=[];s.works.forEach(function(w,i){if(w.ids.length)idx.push(i)});
+  if(!idx.length) return '';
+  return '<section id="works-preview"><div class="wrap"><div class="head"><span class="eyebrow">Портфолио</span><h2>Наши работы</h2></div><div class="works">'+
+    idx.slice(0,3).map(function(i){return workCard(s.works[i],i,false)}).join('')+'</div><div class="ctas more"><a class="btn" href="#works">Все работы ('+idx.length+') →</a></div></div></section>';
+}
+
+function lightbox(s){
+  if(lb==null) return '';
+  var w=s.works[lb.w];
+  if(!w||!w.ids.length){lb=null;return ''}
+  var n=w.ids.length, p=Math.min(lb.p,n-1);
+  return '<div class="modal" data-act="lbbackdrop"><div class="lb" role="dialog" aria-modal="true" aria-label="Фото работы">'+
+    '<img class="lbmain" src="/_blob/'+esc(w.ids[p])+'" alt="'+esc(w.title||'Пример работы')+'"><button class="x" data-act="lbclose" aria-label="Закрыть">✕</button>'+
+    '<div class="lbcap"><div>'+(w.title?'<strong>'+esc(w.title)+'</strong> ':'')+(w.desc?'<span>'+esc(w.desc)+'</span>':'')+'</div>'+
+    (n>1?'<div class="ed-row"><button class="btn small" data-act="lbprev" aria-label="Предыдущее фото">←</button><span class="dur">'+(p+1)+' / '+n+'</span><button class="btn small" data-act="lbnext" aria-label="Следующее фото">→</button></div>':'')+
+    '</div>'+(n>1?'<div class="lbthumbs">'+w.ids.map(function(id,j){return '<button data-act="lbgo" data-j="'+j+'"'+(j===p?' class="on" aria-current="true"':'')+' aria-label="Фото '+(j+1)+'"><img src="/_blob/'+esc(id)+'" alt="" loading="lazy"></button>'}).join('')+'</div>':'')+
+    '</div></div>';
+}
+
+function shrink(file){
+  return new Promise(function(res,rej){
+    var u=URL.createObjectURL(file), im=new Image();
+    im.onload=function(){
+      var k=Math.min(1,1800/Math.max(im.naturalWidth,im.naturalHeight)), c=document.createElement('canvas');
+      c.width=Math.round(im.naturalWidth*k); c.height=Math.round(im.naturalHeight*k);
+      c.getContext('2d').drawImage(im,0,0,c.width,c.height); URL.revokeObjectURL(u);
+      c.toBlob(function(b){b?res(b):rej({code:'decode'})},'image/jpeg',0.85);
+    };
+    im.onerror=function(){URL.revokeObjectURL(u);rej({code:'decode'})};
+    im.src=u;
+  });
+}
+
+function upErr(e){
+  var c=e&&e.code;
+  if(c==='decode'||c==='unsupported_type') return 'формат не подходит, загрузите JPG или PNG';
+  if(c==='too_large') return 'файл слишком большой';
+  if(c==='quota_or_state') return 'закончилось место для фото, удалите ненужные';
+  if(c==='rate_limited') return 'слишком часто, попробуйте через минуту';
+  return 'не получилось загрузить';
+}
+
+function uploadFiles(list,work){
+  var files=[].slice.call(list||[]); if(!files.length||!ASSETS||!editing) return;
+  var isNew=!work; if(isNew){work={ids:[],title:'',desc:''};draft.works.push(work)}
+  var errs=[]; uploading+=files.length; status='Загружаем фото… осталось '+uploading; render();
+  files.reduce(function(p,f){return p.then(function(){
+    return shrink(f).then(function(b){return ASSETS.upload(b,{type:'image/jpeg'})})
+      .then(function(r){work.ids.push(r.id)},function(e){errs.push(f.name+': '+upErr(e))})
+      .then(function(){uploading--; status=uploading?'Загружаем фото… осталось '+uploading:status; render()});
+  })},Promise.resolve()).then(function(){
+    if(isNew&&!work.ids.length){var k=draft.works.indexOf(work);if(k>=0)draft.works.splice(k,1)}
+    status=errs.length?('Не все фото загрузились. '+errs.join('; ')):(isNew?'Работа добавлена. Подпишите её и нажмите «Сохранить и опубликовать».':'Фото добавлены. Нажмите «Сохранить и опубликовать».');
+    render();
+  });
+}
+
+function hero(s){
+  var st=s.studio;
+  var tg=tgUrl(st);
+  return '<div class="wrap"><div class="hero"><span class="eyebrow">Студия оклейки автомобилей</span><h1>Невидимая защита кузова плёнкой '+esc(filmName())+'</h1><div class="stripes" aria-hidden="true"><i></i><i></i><i></i></div><p>'+esc(st.tagline)+'</p>'+
+  '<div class="facts"><div><b>'+esc(filmName())+'</b><span>полиуретановая плёнка</span></div><div><b>5 лет</b><span>гарантия на плёнку</span></div><div><b>Глянец</b><span>прозрачная, цвет кузова не меняется</span></div></div>'+
+  '<div class="ctas"><button class="btn primary" data-act="consult">Получить консультацию</button>'+(tg?'<a class="btn" href="'+esc(tg)+'" target="_blank" rel="noopener">Написать в Telegram</a>':'')+'<a class="btn" href="#services">Услуги и цены</a></div></div></div>';
+}
+
+function svcNorm(v){return {name:v.name||'',price:v.price||'',listTitle:v.listTitle||'',items:Array.isArray(v.items)?v.items:(v.desc?[v.desc]:[]),gift:v.gift||'',note:v.note||'',img:v.img||'',zones:Array.isArray(v.zones)?v.zones:[],pick:!!v.pick}}
+var pickSel=[], consultZones=[];
+function uploadSvcImg(i,file){
+  if(!file||!ASSETS||!editing) return;
+  var sv=draft.services[i]; if(!sv) return;
+  uploading++; status='Загружаем картинку…'; render();
+  shrink(file).then(function(b){return ASSETS.upload(b,{type:'image/jpeg'})})
+    .then(function(r){sv.img=r.id;status='Картинка добавлена. Нажмите «Сохранить и опубликовать».'},function(e){status='Картинка не загрузилась: '+upErr(e)+'.'})
+    .then(function(){uploading--;render()});
+}
+function svcItem(t){var m=String(t).match(/^(.*?)\s*\((.*)\)\s*$/);return m?esc(m[1])+'<small>'+esc(m[2])+'</small>':esc(t)}
+var ZL={bumper:'передний бампер',optics:'передняя оптика',hood:'капот',fenders:'передние крылья',mirrors:'зеркала',pillars:'стойки и часть крыши',roof:'крыша',doors:'двери',sills:'пороги',rfenders:'задние крылья',trunklid:'крышка багажника',trunk:'зона багажника',rbumper:'задний бампер'};
+var Z_ORDER=['roof','hood','pillars','bumper','fenders','doors','sills','rfenders','trunklid','trunk','rbumper','optics','mirrors'];
+function pm(d){return d.replace(/(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/g,function(m,x,y){return x+','+(Math.round((824-parseFloat(y))*10)/10)})}
+function pp(d){return [d,pm(d)]}
+var ZONES={
+  bumper:['M150,205 C115,230 97,320 97,412 C97,504 115,594 150,619 L160,606 C128,582 112,504 112,412 C112,320 128,242 160,218 Z'],
+  hood:['M160,218 C210,226 270,236 320,244 C302,324 302,500 320,580 C270,588 210,598 160,606 C128,582 112,504 112,412 C112,320 128,242 160,218 Z'],
+  fenders:pp('M150,205 C210,188 280,183 340,183 L340,232 C333,236 326,240 320,244 C270,236 210,226 160,218 Z'),
+  optics:pp('M112,262 C124,232 148,214 190,206 L194,218 C158,226 134,242 124,268 Z'),
+  pillars:['M312,236 C400,224 480,220 556,222 L556,602 C480,604 400,600 312,588 C292,500 292,324 312,236 Z M320,244 C400,234 480,231 556,232 L556,592 C480,593 400,590 320,580 C302,500 302,324 320,244 Z'],
+  roof:['M556,232 C700,227 880,227 1000,233 C1016,235 1028,240 1034,248 C1042,320 1042,504 1034,576 C1028,584 1016,589 1000,591 C880,597 700,597 556,592 Z'],
+  doors:pp('M340,189 L950,191 L950,214 C860,209 720,209 600,212 C520,214 420,222 340,232 Z'),
+  sills:pp('M350,182 C600,181 800,183 940,185 L940,191 C800,189 600,187 350,188 Z'),
+  rfenders:pp('M950,186 C1030,188 1075,196 1100,212 L1092,224 C1074,236 1054,240 1034,248 C1028,240 1016,235 1000,233 L950,214 Z'),
+  trunklid:['M1034,248 C1050,244 1064,244 1078,250 C1090,320 1090,504 1078,574 C1064,580 1050,580 1034,576 C1042,504 1042,320 1034,248 Z'],
+  trunk:['M1078,250 L1092,240 C1106,320 1106,504 1092,584 L1078,574 C1090,504 1090,320 1078,250 Z'],
+  rbumper:['M1100,212 C1124,264 1130,344 1130,412 C1130,480 1124,560 1100,612 L1092,584 C1106,504 1106,320 1092,240 Z'],
+  mirrors:pp('M436,196 C428,168 436,138 466,128 C488,122 497,138 490,162 L474,198 Z')
+};
+var CAR_N=0;
+function carSVG(on,pick,label){
+  var n=++CAR_N, sel={}, avail={};
+  (on||[]).forEach(function(k){sel[k]=1}); (pick||[]).forEach(function(k){avail[k]=1});
+  var TOPZ={optics:1,mirrors:1};var z=Z_ORDER.filter(function(k){return !TOPZ[k]}).map(function(k){var click=!!(pick&&avail[k]);
+    return ZONES[k].map(function(d){return '<path d="'+d+'" class="z'+(sel[k]?' on':'')+(click?' pk':'')+'"'+(k==='pillars'?' fill-rule="evenodd"':'')+
+      (click?' data-act="zone" data-z="'+k+'"':'')+'><title>'+ZL[k]+'</title></path>'}).join('')}).join('');
+  var id=function(s){return s+n}, u=function(s){return 'url(#'+s+n+')'};
+  var body='M150,205 C115,230 97,320 97,412 C97,504 115,594 150,619 C210,636 280,641 340,641 L950,638 C1030,636 1075,628 1100,612 C1124,560 1130,480 1130,412 C1130,344 1124,264 1100,212 C1075,196 1030,188 950,186 L340,183 C280,183 210,188 150,205 Z';
+  var roof='M556,232 C700,227 880,227 1000,233 C1016,235 1028,240 1034,248 C1042,320 1042,504 1034,576 C1028,584 1016,589 1000,591 C880,597 700,597 556,592 Z';
+  var ws='M320,244 C400,234 480,231 556,232 L556,592 C480,593 400,590 320,580 C302,500 302,324 320,244 Z';
+  var rw='M1042,254 C1056,256 1068,262 1076,270 C1084,340 1084,484 1076,554 C1068,562 1056,568 1042,570 C1050,500 1050,324 1042,254 Z';
+  var sg='M330,236 C420,222 520,214 600,212 C760,208 900,210 1004,218 C1018,222 1028,230 1034,240 C1028,236 1016,233 1000,233 C880,227 700,227 556,232 C480,231 400,234 320,244 Z';
+  var mir='M436,196 C428,168 436,138 466,128 C488,122 497,138 490,162 L474,198 Z';
+  var mm=function(d){return carMir2(d)};
+  return '<svg class="car draw" viewBox="60 100 1110 620" role="img" aria-label="'+esc(label||'Схема автомобиля')+'">'+
+  '<defs>'+
+    '<filter id="'+id('sh')+'" x="-10%" y="-25%" width="120%" height="150%"><feGaussianBlur stdDeviation="16"/></filter>'+
+    '<filter id="'+id('bl')+'" x="-10%" y="-20%" width="120%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>'+
+    '<linearGradient id="'+id('pv')+'" x1="0" y1="0" x2="0" y2="1">'+
+      '<stop offset="0" stop-color="#6E9A8B"/><stop offset=".05" stop-color="#9CC3B4"/><stop offset=".14" stop-color="#BCDACD"/><stop offset=".3" stop-color="#CBE4D9"/>'+
+      '<stop offset=".5" stop-color="#BFDCD0"/><stop offset=".7" stop-color="#CBE4D9"/><stop offset=".86" stop-color="#BCDACD"/><stop offset=".95" stop-color="#9CC3B4"/><stop offset="1" stop-color="#6E9A8B"/></linearGradient>'+
+    '<linearGradient id="'+id('ph')+'" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".14"/><stop offset=".06" stop-color="#000" stop-opacity="0"/><stop offset=".94" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".16"/></linearGradient>'+
+    '<linearGradient id="'+id('rf')+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4D9C2"/><stop offset=".2" stop-color="#F7F0E1"/><stop offset=".5" stop-color="#EEE5D2"/><stop offset=".8" stop-color="#F7F0E1"/><stop offset="1" stop-color="#E4D9C2"/></linearGradient>'+
+    '<linearGradient id="'+id('gl')+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A434B"/><stop offset=".45" stop-color="#090B0D"/><stop offset="1" stop-color="#22282E"/></linearGradient>'+
+    '<linearGradient id="'+id('tl')+'" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7A0F0B"/><stop offset=".6" stop-color="#D8261C"/><stop offset="1" stop-color="#FF5A4E"/></linearGradient>'+
+    '<radialGradient id="'+id('hi')+'" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>'+
+    '<clipPath id="'+id('ck')+'"><path d="'+body+'"/></clipPath>'+
+    '<clipPath id="'+id('cw')+'"><path d="'+ws+'"/></clipPath>'+
+    '<clipPath id="'+id('cr')+'"><path d="'+roof+'"/></clipPath>'+
+  '</defs>'+
+  /* shadow */
+  '<path class="cshadow" d="'+body+'" transform="translate(6,22)" filter="'+u('sh')+'"/>'+
+  /* tyres peeking */
+  '<g class="tyres"><rect x="190" y="170" width="120" height="24" rx="10"/><rect x="190" y="630" width="120" height="24" rx="10"/><rect x="860" y="172" width="120" height="24" rx="10"/><rect x="860" y="628" width="120" height="24" rx="10"/></g>'+
+  /* paint */
+  '<path d="'+body+'" fill="'+u('pv')+'"/><path d="'+body+'" fill="'+u('ph')+'"/>'+
+  '<g clip-path="'+u('ck')+'">'+
+    '<ellipse cx="215" cy="330" rx="95" ry="22" fill="'+u('hi')+'" filter="'+u('bl')+'" opacity=".9"/>'+
+    '<ellipse cx="215" cy="494" rx="95" ry="22" fill="'+u('hi')+'" filter="'+u('bl')+'" opacity=".9"/>'+
+  '</g>'+
+  '<path class="edge" d="'+body+'"/>'+
+  /* side glass */
+  '<path class="sglass" d="'+sg+'"/><path class="sglass" d="'+mm(sg)+'"/>'+
+  /* roof (black, floating) */
+  '<path fill="'+u('rf')+'" d="'+roof+'"/>'+
+  '<g clip-path="'+u('cr')+'">'+
+    '<path class="rrefl" d="M600,262 C760,256 900,258 1000,266 L1000,278 C900,270 760,268 600,274 Z"/>'+
+    '<path class="rrefl soft" d="M600,550 C760,556 900,554 1000,546 L1000,558 C900,566 760,568 600,562 Z"/>'+
+  '</g>'+
+  '<path class="rail" d="M604,246 C760,240 900,240 1004,248 M604,578 C760,584 900,584 1004,576"/>'+
+  /* windshield */
+  '<path fill="'+u('gl')+'" d="'+ws+'"/>'+
+  '<g clip-path="'+u('cw')+'">'+
+    '<path class="dash" d="M300,200 L352,200 C344,300 344,524 352,624 L300,624 Z"/>'+
+    '<ellipse class="swheel" cx="372" cy="520" rx="10" ry="36"/>'+
+    '<rect class="screen" x="356" y="372" width="10" height="60" rx="3"/>'+
+    '<path class="grefl" d="M330,226 L420,212 L372,600 L326,594 Z"/><path class="grefl soft" d="M440,210 L470,208 L440,612 L410,610 Z"/>'+
+  '</g>'+
+  '<path class="wframe" d="'+ws+'"/>'+
+  /* rear glass */
+  '<path fill="'+u('gl')+'" d="'+rw+'"/><path class="grefl" d="M1047,266 L1058,268 L1056,556 L1046,558 Z"/>'+
+  /* hood details */
+  '<path class="crease" d="M150,262 C200,246 252,238 302,236 M150,562 C200,578 252,586 302,588 M190,360 C230,356 270,354 300,354 M190,464 C230,468 270,470 300,470"/>'+
+  '<circle class="nozzle" cx="286" cy="352" r="3"/><circle class="nozzle" cx="286" cy="472" r="3"/>'+
+  /* door seams & handles */
+  '<path class="seam" d="M640,186 L640,203 M640,621 L640,638 M948,187 L948,203 M948,621 L948,637"/>'+
+  '<rect class="handle" x="560" y="186.5" width="40" height="7" rx="3.5"/><rect class="handle" x="840" y="186.5" width="40" height="7" rx="3.5"/>'+
+  '<rect class="handle" x="560" y="630.5" width="40" height="7" rx="3.5"/><rect class="handle" x="840" y="630.5" width="40" height="7" rx="3.5"/>'+
+  /* zones */
+  z+
+  /* mirrors (black caps) */
+  '<path class="mirror" d="'+mir+'"/><path class="mirror" d="'+mm(mir)+'"/>'+
+  '<path class="mglass" d="M444,190 C440,170 446,148 466,140 C478,136 484,144 480,160 L468,190 Z"/><path class="mglass" d="'+mm('M444,190 C440,170 446,148 466,140 C478,136 484,144 480,160 L468,190 Z')+'"/>'+
+  /* headlights: slim LED */
+  '<path class="lamp" d="M112,262 C124,232 148,214 190,206 L194,218 C158,226 134,242 124,268 Z"/><path class="lamp" d="'+mm('M112,262 C124,232 148,214 190,206 L194,218 C158,226 134,242 124,268 Z')+'"/>'+
+  '<path class="led" d="M118,258 C130,236 150,222 186,214"/><path class="led" d="'+mm('M118,258 C130,236 150,222 186,214')+'"/>'+
+  /* tail light bar */
+  '<path fill="'+u('tl')+'" class="tail" d="M1100,218 C1112,230 1118,250 1120,270 L1112,272 C1110,254 1104,238 1094,226 Z"/><path fill="'+u('tl')+'" class="tail" d="'+mm('M1100,218 C1112,230 1118,250 1120,270 L1112,272 C1110,254 1104,238 1094,226 Z')+'"/>'+
+  '<path class="tailbar" d="M1116,274 C1120,340 1120,484 1116,550"/>'+
+  /* zones that sit on top of mirrors */
+  ['optics','mirrors'].map(function(k){var click=!!(pick&&avail[k]);return ZONES[k].map(function(d){return '<path d="'+d+'" class="z'+(sel[k]?' on':'')+(click?' pk':'')+'"'+(click?' data-act="zone" data-z="'+k+'"':'')+'><title>'+ZL[k]+'</title></path>'}).join('')}).join('')+
+  '</svg>';
+}
+function carMir2(d){return d.replace(/(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/g,function(m,x,y){return x+','+(Math.round((824-parseFloat(y))*10)/10)})}
+
+function services(s){
+  var items;
+  if(editing){
+    items=s.services.map(function(v,i){return '<div class="svc ed">'+
+      (v.img?'<img class="svc-img" src="/_blob/'+esc(v.img)+'" alt="">':((v.zones.length||v.pick)?carSVG(v.pick?[]:v.zones,null,v.name):''))+
+      '<fieldset class="zedit"><legend>'+(v.pick?'Зоны, из которых клиент выбирает':'Зоны на схеме')+'</legend>'+
+        Z_ORDER.map(function(k){return '<label><input type="checkbox" id="zs-'+i+'-'+k+'" data-zsvc="'+i+'" value="'+k+'"'+(v.zones.indexOf(k)>=0?' checked':'')+'> '+ZL[k]+'</label>'}).join('')+
+        '<label class="zpick"><input type="checkbox" id="zp-'+i+'" data-zpick="'+i+'"'+(v.pick?' checked':'')+'> Клиент сам выбирает зоны на схеме</label></fieldset>'+
+      '<div class="ed-row">'+(ASSETS?'<label class="btn small" for="svc-img-'+i+'">'+(v.img?'Заменить картинку':'Своя картинка вместо схемы')+'</label><input type="file" id="svc-img-'+i+'" data-si="'+i+'" accept="image/*" hidden>':'')+
+      (v.img?'<button class="btn small" data-act="svcimgdel" data-i="'+i+'">Убрать картинку</button>':'')+'</div>'+
+      '<div class="ed-row"><input class="f" id="svc-name-'+i+'" style="flex:2" data-svc="'+i+'" data-k="name" value="'+esc(v.name)+'" placeholder="Название, например Комплекс 01"><input class="f" id="svc-price-'+i+'" style="flex:1" data-svc="'+i+'" data-k="price" value="'+esc(v.price)+'" placeholder="Цена"></div>'+
+      '<input class="f" id="svc-lt-'+i+'" data-svc="'+i+'" data-k="listTitle" value="'+esc(v.listTitle)+'" placeholder="Заголовок списка, например «В комплекс входят:»">'+
+      '<textarea class="f" id="svc-items-'+i+'" rows="6" data-svc="'+i+'" data-k="items" placeholder="Каждый пункт с новой строки. Пояснение можно добавить в скобках">'+esc(v.items.join('\n'))+'</textarea>'+
+      '<input class="f" id="svc-gift-'+i+'" data-svc="'+i+'" data-k="gift" value="'+esc(v.gift)+'" placeholder="Подарок (необязательно)">'+
+      '<input class="f" id="svc-note-'+i+'" data-svc="'+i+'" data-k="note" value="'+esc(v.note)+'" placeholder="Короткий итог, например «Базовая защита основных зон риска»">'+
+      '<button class="btn-del" style="margin-left:0;justify-self:start" data-act="delsvc" data-i="'+i+'">удалить услугу</button></div>'}).join('')+
+      '<button class="svc btn" style="justify-content:center;border-style:dashed" data-act="addsvc">+ Добавить услугу</button>';
+  } else {
+    items=s.services.map(function(v){
+      var pk=v.pick&&v.zones.length;
+      var pic=v.img?'<img class="svc-img" src="/_blob/'+esc(v.img)+'" alt="'+esc(v.name)+': защищаемые зоны выделены цветом" loading="lazy">':
+        (v.zones.length?carSVG(pk?pickSel:v.zones,pk?v.zones:null,v.name+': защищаемые зоны выделены цветом'):'');
+      var list=pk?
+        '<div class="zchips">'+v.zones.map(function(k){var on=pickSel.indexOf(k)>=0;return '<button class="zchip'+(on?' on':'')+'" data-act="zone" data-z="'+k+'" aria-pressed="'+on+'">'+esc(ZL[k])+'</button>'}).join('')+'</div>'+
+        '<p class="note">'+(pickSel.length?'Выбрано зон: '+pickSel.length+'. Нажмите на зону ещё раз, чтобы убрать её.':'Нажимайте на зоны на схеме или в списке.')+'</p>'+
+        '<button class="btn primary" data-act="consultzones"'+(pickSel.length?'':' disabled')+'>Узнать стоимость</button>':
+        (v.items.length?'<ul class="inc">'+v.items.map(function(t){return '<li>'+svcItem(t)+'</li>'}).join('')+'</ul>':'');
+      return '<div class="svc">'+pic+
+      '<div class="svc-top"><h3>'+esc(v.name)+'</h3>'+(v.price?'<span class="price">'+esc(v.price)+'</span>':'')+'</div>'+
+      (v.listTitle?'<p class="lt">'+esc(v.listTitle)+'</p>':'')+list+
+      (v.gift?'<p class="gift">'+esc(v.gift)+'</p>':'')+
+      (v.note?'<p class="note">'+esc(v.note)+'</p>':'')+'</div>'}).join('');
+  }
+  return '<section id="services"><div class="wrap"><div class="head"><span class="eyebrow">Услуги и цены</span><h2>Комплексы защиты</h2>'+
+    '<p>Плёнка защищает кузов от сколов, мелких царапин, песка и реагентов, следов ежедневной эксплуатации. Работаем только с прозрачной глянцевой полиуретановой плёнкой '+esc(filmName())+', гарантия на плёнку 5 лет. Цены в белорусских рублях; итоговая стоимость зависит от размера автомобиля, точную назовём после осмотра.</p></div>'+
+    '<div class="services">'+items+'</div></div></section>';
+}
+
+function groupDays(slots){
+  var t=today(), g={};
+  slots.filter(function(x){return x.d>=t}).sort(byTime).forEach(function(x){(g[x.d]=g[x.d]||[]).push(x)});
+  return g;
+}
+
+function schedule(s){
+  var head='<div class="head"><span class="eyebrow">Запись</span><h2>Свободные окошки</h2><p>Выберите удобное время, оставьте контакты и отправьте заявку. Окошко закрепится за вами, когда мастер подтвердит запись.</p></div>';
+  var body;
+  if(editing){
+    var t=new Date(), rows=[], g=groupDays(s.slots), hrs=hourList(s);
+    for(var i=0;i<28;i++){
+      var d=new Date(t.getFullYear(),t.getMonth(),t.getDate()+i), k=key(d), list=g[k]||[];
+      rows.push('<div class="day"><h3>'+esc(label(k))+'</h3><div class="ed-row">'+
+        (list.length?list.map(function(x){var idx=s.slots.indexOf(x);return x.b?
+          '<span class="ed-chip busy">'+esc(fmtT(x.t))+' · занято'+(x.code?' · '+esc(x.code):'')+
+          '<button class="ok" data-act="unbook" data-i="'+idx+'">отменить запись</button><button data-act="delslot" data-i="'+idx+'">удалить окошко</button></span>':
+          '<span class="ed-chip free">'+esc(fmtT(x.t))+(offHours(s,x.t)?' · вне графика':'')+
+          '<button class="ok" data-act="confopen" data-i="'+idx+'">подтвердить запись</button><button data-act="delslot" data-i="'+idx+'">удалить окошко</button></span>'}).join(''):'<span class="edit-tag">нет окошек</span>')+
+        '</div>'+confForm(s,k)+'<div class="ed-row">'+
+          '<select class="f" id="h-'+k+'" aria-label="Час">'+opts(hrs,hrs[0])+'</select>'+
+          '<span>:</span><select class="f" id="m-'+k+'" aria-label="Минуты">'+opts(['00','15','30','45'],'00')+'</select><button class="btn small" data-act="addslot" data-d="'+k+'">+ окошко</button></div></div>');
+    }
+    body='<div class="days">'+rows.join('')+'</div>';
+  } else {
+    var g2=groupDays(s.slots), keys=Object.keys(g2);
+    if(!keys.length) body='<div class="empty">Свободных окошек пока нет. Напишите нам, и мы подберём время.</div>';
+    else body='<div class="days">'+keys.map(function(k){
+      var list=g2[k], free=list.filter(function(x){return !x.b}).length;
+      return '<div class="day"><div><h3>'+esc(label(k))+'</h3><span class="count">'+(free?('свободно: '+free):'всё занято')+'</span></div><div class="chips">'+
+        list.map(function(x){var sel=picked&&picked.d===x.d&&picked.t===x.t;
+          return x.b?'<span class="chip busy">'+esc(fmtT(x.t))+'</span>':'<button class="chip'+(sel?' sel':'')+'" data-act="pick" data-d="'+esc(x.d)+'" data-t="'+esc(x.t)+'" aria-pressed="'+sel+'">'+esc(fmtT(x.t))+'</button>'}).join('')+
+        '</div></div>'}).join('')+'</div>'+pickedPanel(s);
+  }
+  return '<section id="schedule"><div class="wrap">'+head+body+(editing?'':checkBlock(s))+'</div></section>';
+}
+
+var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+function normCode(v){v=String(v||'').toUpperCase().replace(/\s/g,'');if(/^\d{4}$/.test(v))v='PL-'+v;return /^PL-?\d{4}$/.test(v)?'PL-'+v.slice(-4):''}
+function findCode(s,code){for(var i=0;i<s.slots.length;i++){if(s.slots[i].code===code)return s.slots[i]}return null}
+function genCode(){var c;do{c='PL-'+(1000+Math.floor(Math.random()*9000))}while(findCode(STATE,c));return c}
+function msgFor(p){
+  return 'Здравствуйте! Хочу записаться.\nКод записи: '+bookCode+'\nДата и время: '+label(p.d)+', '+fmtT(p.t)+
+    '\nИмя: '+bookForm.name.trim()+'\nТелефон: '+bookForm.phone.trim()+
+    (bookForm.car.trim()?'\nАвтомобиль: '+bookForm.car.trim():'')+
+    (bookForm.email.trim()?'\nПочта для подтверждения: '+bookForm.email.trim():'');
+}
+function pickedPanel(s){
+  if(!picked) return '';
+  var st=s.studio, tg=tgUrl(st), ig=safeUrl(st.instagram), body;
+  if(!bookCode){
+    body='<p>Оставьте контакты и отправьте заявку. Окошко закрепится за вами, когда мастер подтвердит запись.</p>'+
+      '<form id="bform" class="cform" novalidate>'+
+      '<label for="b-name">Ваше имя<input class="f" id="b-name" data-b="name" autocomplete="name" value="'+esc(bookForm.name)+'"></label>'+
+      '<label for="b-phone">Телефон<input class="f" id="b-phone" data-b="phone" type="tel" autocomplete="tel" placeholder="+375 __ ___-__-__" value="'+esc(bookForm.phone)+'"></label>'+
+      '<label for="b-car">Автомобиль (необязательно)<input class="f" id="b-car" data-b="car" placeholder="Марка, модель, год" value="'+esc(bookForm.car)+'"></label>'+
+      '<label for="b-email">Почта (необязательно): пришлём письмо, когда запись будет подтверждена<input class="f" id="b-email" data-b="email" type="email" autocomplete="email" placeholder="name@example.com" value="'+esc(bookForm.email)+'"></label>'+
+      '<p class="err" role="alert">'+esc(bookErr)+'</p>'+
+      '<div class="ctas"><button class="btn primary" type="submit">Получить код записи</button></div></form>';
+  } else {
+    var em=bookForm.email.trim();
+    body='<div class="sent"><p>Ваш код записи</p><div class="code">'+esc(bookCode)+'</div>'+
+      '<p>Сохраните код. Мы скопировали текст заявки: откройте Telegram, вставьте его в чат с нами и отправьте. Пока мастер не подтвердит запись, окошко остаётся свободным для других. '+
+      'Статус можно проверить по коду в блоке «Проверить запись» ниже'+(em?', а подтверждение придёт на '+esc(em):'')+'.</p>'+
+      '<textarea class="f" id="b-out" rows="6" readonly>'+esc(bookText)+'</textarea>'+
+      '<div class="ctas">'+(tg?'<a class="btn primary" href="'+esc(tg)+'" target="_blank" rel="noopener">Отправить в Telegram</a>':'')+
+      (ig?'<a class="btn" href="'+esc(ig)+'" target="_blank" rel="noopener">Отправить в Instagram</a>':'')+
+      '<button class="btn" data-act="bcopy">Скопировать ещё раз</button><button class="btn" data-act="bedit">Изменить данные</button></div></div>';
+  }
+  return '<div class="picked" id="picked"><strong>'+esc(label(picked.d))+', '+esc(fmtT(picked.t))+'</strong>'+body+
+    '<p>Телефон: <span style="user-select:all">'+esc(st.phone)+'</span></p></div>';
+}
+
+function checkBlock(s){
+  var res='';
+  if(chkRes){
+    var x=chkRes.code?findCode(s,chkRes.code):null;
+    if(!chkRes.code) res='<p class="err">Код должен быть вида PL-4827.</p>';
+    else if(x&&x.b) res='<p class="chk-ok">Запись подтверждена: '+esc(label(x.d))+', '+esc(fmtT(x.t))+'.</p><p class="chk-wait">Ждём вас по адресу: '+esc(s.studio.address)+'.</p>';
+    else res='<p class="chk-wait">Запись с кодом '+esc(chkRes.code)+' пока не подтверждена. Мастер подтверждает заявки после проверки расписания. Если заявку ещё не отправили, отправьте её нам в Telegram.</p>';
+  }
+  return '<div class="check" id="check"><h3>Проверить запись</h3><form id="chkform" novalidate>'+
+    '<input class="f" id="chk-code" data-chk="1" placeholder="Код записи, например PL-4827" aria-label="Код записи" value="'+esc(chkCode)+'">'+
+    '<button class="btn" type="submit">Проверить</button></form>'+res+'</div>';
+}
+
+function saveReqs(){try{localStorage.setItem(REQ_KEY,JSON.stringify(REQS))}catch(e){}}
+function slotFor(s,q){for(var i=0;i<s.slots.length;i++){var x=s.slots[i];if(x.d===q.d&&x.t===q.t)return x}return null}
+function parseFields(txt){
+  var r={};
+  String(txt||'').split(/\r?\n/).forEach(function(l){
+    var m=l.match(/^\s*([^:]+?)\s*:\s*(.*?)\s*$/); if(!m) return;
+    var k=m[1].toLowerCase(), v=m[2];
+    if(k==='код записи') r.code=normCode(v);
+    else if(k==='дата и время') r.when=v;
+    else if(k==='имя') r.name=v;
+    else if(k==='телефон') r.phone=v;
+    else if(k==='автомобиль') r.car=v;
+    else if(k.indexOf('почта')===0) r.email=v;
+  });
+  return r;
+}
+function parseReq(txt,s){
+  var r={};
+  String(txt||'').split(/\r?\n/).forEach(function(l){
+    var m=l.match(/^\s*([^:]+?)\s*:\s*(.*?)\s*$/); if(!m) return;
+    var k=m[1].toLowerCase(), v=m[2];
+    if(k==='код записи') r.code=normCode(v);
+    else if(k==='дата и время') r.when=v;
+    else if(k==='имя') r.name=v;
+    else if(k==='телефон') r.phone=v;
+    else if(k==='автомобиль') r.car=v;
+    else if(k.indexOf('почта')===0) r.email=v;
+  });
+  if(!r.code||!r.when) return {err:'Не нашли в тексте код записи и дату. Скопируйте сообщение клиента целиком.'};
+  var t=today();
+  for(var i=0;i<s.slots.length;i++){var x=s.slots[i];
+    if(x.d>=t&&(label(x.d)+', '+fmtT(x.t)).toLowerCase()===r.when.toLowerCase()){r.d=x.d;r.t=x.t;return r}}
+  return {err:'Окошко «'+r.when+'» не найдено. Возможно, его удалили или дата уже прошла.'};
+}
+
+function reqBox(s){
+  var t=today(); REQS=REQS.filter(function(q){return q.d>=t});
+  var items=REQS.map(function(q,i){var x=slotFor(s,q);
+    return '<div class="req-item"><span><b>'+esc(q.code)+'</b> · '+esc(label(q.d))+', '+esc(fmtT(q.t))+(q.name?' · '+esc(q.name):'')+(q.phone?' · '+esc(q.phone):'')+
+      (!x?' <span class="warn">окошка больше нет</span>':(x.b?' <span class="warn">окошко уже занято</span>':''))+'</span>'+
+      '<button class="btn-del" data-act="reqdel" data-i="'+i+'">удалить заявку</button></div>'}).join('');
+  return '<div class="reqbox"><strong>Заявки клиентов</strong>'+
+    '<p class="edit-tag">Скопируйте сообщение клиента из Telegram целиком и вставьте сюда. Сайт найдёт окошко, и у него появится кнопка «подтвердить». Заявки хранятся только в этом браузере и на сайт не публикуются.</p>'+
+    '<textarea class="f" id="req-in" data-req="1" rows="4" placeholder="Здравствуйте! Хочу записаться. Код записи: PL-…">'+esc(reqText)+'</textarea>'+
+    '<p class="err" role="alert">'+esc(reqErr)+'</p>'+
+    '<div class="ed-row"><button class="btn small primary" data-act="reqadd">Добавить заявку</button></div>'+items+'</div>';
+}
+
+function confForm(s,k){
+  if(confirmIdx==null) return '';
+  var x=s.slots[confirmIdx]; if(!x||x.d!==k) return '';
+  return '<div class="conf"><strong>Подтвердить запись на '+esc(fmtT(x.t))+'</strong>'+
+    '<label for="cf-paste">Вставьте сообщение клиента из Telegram, и поля заполнятся сами<textarea class="f" id="cf-paste" data-cfp="1" rows="3" placeholder="Здравствуйте! Хочу записаться. Код записи: PL-…"></textarea></label>'+
+    (conf.phone?'<p class="cphone">Телефон клиента: <b style="user-select:all">'+esc(conf.phone)+'</b>'+(conf.car?' · '+esc(conf.car):'')+'</p>':'')+
+    '<label for="cf-code">Код записи<input class="f" id="cf-code" data-cf="code" placeholder="PL-4827" value="'+esc(conf.code)+'"></label>'+
+    '<label for="cf-name">Имя клиента<input class="f" id="cf-name" data-cf="name" value="'+esc(conf.name)+'"></label>'+
+    '<label for="cf-phone">Телефон клиента<input class="f" id="cf-phone" data-cf="phone" type="tel" value="'+esc(conf.phone)+'"></label>'+
+    '<label for="cf-email">Почта клиента (необязательно)<input class="f" id="cf-email" data-cf="email" type="email" value="'+esc(conf.email)+'"'+(MCP?'':' disabled')+'></label>'+
+    (MCP?'':'<p class="edit-tag">Письма из этого окна отправить нельзя. Откройте сайт на claude.ai, где подключён Gmail.</p>')+
+    '<p class="edit-tag">Если указана почта, клиенту уйдёт письмо с вашего Gmail. Сайт сразу сохранится вместе с остальными правками.</p>'+
+    '<p class="err" role="alert">'+esc(confErr)+'</p>'+
+    '<div class="ed-row"><button class="btn small primary" data-act="confirm"'+(confBusy?' disabled':'')+'>Подтвердить и сохранить</button><button class="btn small" data-act="confclose">Отмена</button></div></div>';
+}
+
+function mailErr(e){
+  var c=e&&e.code;
+  if(c==='server_not_connected'||c==='server_not_found') return 'Gmail не подключён. Подключите его на claude.ai: Настройки → Connectors → Gmail, затем попробуйте снова.';
+  if(c==='needs_reauth') return 'Доступ к Gmail истёк. Переподключите Gmail на claude.ai в Настройки → Connectors.';
+  if(c==='approval_required'||c==='not_in_manifest'||c==='consent_required') return 'Нужно разрешить сайту отправлять письма через Gmail. Нажмите кнопку ещё раз и выберите «Разрешить».';
+  if(c==='selection_required') return 'Выберите, какой Gmail использовать, в окне claude.ai и попробуйте снова.';
+  if(c==='blocked_by_policy') return 'Отправка писем через Gmail запрещена настройками вашей организации.';
+  if(c==='tool_error') return 'Gmail не принял письмо: '+(e.message||'проверьте адрес почты')+'.';
+  if(c==='server_unavailable'||c==='upstream_error'||c==='cancelled') return 'Gmail не ответил. Письмо могло уйти: проверьте папку «Отправленные», прежде чем пробовать снова. Запись пока не подтверждена.';
+  return 'Письмо отправить не получилось. Запись пока не подтверждена.';
+}
+
+function doConfirm(){
+  var x=draft.slots[confirmIdx]; if(!x||confBusy) return;
+  var code=normCode(conf.code), email=conf.email.trim();
+  if(conf.code.trim()&&!code){confErr='Код должен быть вида PL-4827.';render();return}
+  if(code&&findCode(draft,code)&&findCode(draft,code)!==x){confErr='Этот код уже привязан к другому окошку.';render();return}
+  if(email&&!EMAIL_RE.test(email)){confErr='Проверьте адрес почты.';render();return}
+  if(email&&!MCP){confErr='Письмо отсюда не отправить. Очистите поле почты, чтобы подтвердить без письма.';render();return}
+  if(uploading){confErr='Дождитесь окончания загрузки фото.';render();return}
+  confErr='';confBusy=true;status=email?'Отправляем письмо клиенту…':'Сохраняем…';render();
+  var st=draft.studio, nm=conf.name.trim();
+  var send=email?MCP.callTool('Gmail','send_message',{to:[email],subject:'Запись подтверждена: '+st.name,
+    body:'Здравствуйте'+(nm?', '+nm:'')+'!\n\nВаша запись в студию '+st.name+' подтверждена.\n\nДата и время: '+label(x.d)+', '+fmtT(x.t)+
+      (code?'\nКод записи: '+code:'')+'\nАдрес: '+st.address+'\nТелефон: '+st.phone+
+      '\n\nЕсли планы изменятся, пожалуйста, сообщите нам заранее.\n\n'+st.name}):Promise.resolve();
+  send.then(function(){
+    x.b=true; if(code)x.code=code;
+    REQS=REQS.filter(function(q){return q.code!==confReq&&q.code!==code});saveReqs();
+    confirmIdx=null; confReq=null; conf={code:'',email:'',name:'',phone:'',car:''}; confBusy=false;
+    save(email?'Письмо отправлено. ':'');
+  },function(e){confBusy=false;status='';confErr=mailErr(e);render()});
+}
+
+function contacts(s){
+  var st=s.studio;
+  if(editing){
+    var f=[['name','Название студии'],['tagline','Описание под заголовком'],['film','Название плёнки (после сохранения заменится во всех текстах сайта)'],['address','Адрес'],['hours','Часы работы'],['phone','Телефон (он же номер для Telegram)'],['instagram','Instagram (ссылка https://instagram.com/...)'],['formUrl','Ссылка на форму заявок, например Google Форму (необязательно)']];
+    return '<footer id="contacts"><div class="wrap"><div class="head"><span class="eyebrow">Контакты</span><h2>Контакты и соцсети</h2><p>Пустое поле соцсети скрывает кнопку.</p></div><div class="form">'+
+      f.map(function(x){return '<label for="st-'+x[0]+'">'+x[1]+'<input class="f" id="st-'+x[0]+'" data-st="'+x[0]+'" value="'+esc(st[x[0]])+'"></label>'}).join('')+'</div></div></footer>';
+  }
+  return '<footer id="contacts"><div class="wrap"><div class="head"><span class="eyebrow">Контакты</span><h2>Приезжайте на осмотр</h2></div><div class="contacts">'+
+    '<div><div class="k">Адрес</div><div class="v">'+esc(st.address)+'</div></div>'+
+    '<div><div class="k">Часы работы</div><div class="v">'+esc(st.hours)+'</div></div>'+
+    '<div><div class="k">Телефон</div><div class="v"><span id="phone">'+esc(st.phone)+'</span><button class="copy" data-act="copyphone">копировать</button></div></div>'+
+    '<div><div class="k">Мы в соцсетях</div><div class="socials" style="margin-top:6px">'+socials(st,'small')+'</div></div>'+
+    '</div></div></footer>';
+}
+
+function consultMsg(){
+  return 'Здравствуйте! Хочу получить консультацию по оклейке плёнкой '+filmName()+'. Прошу перезвонить.\n'+
+    (consultZones.length?'Интересуют зоны: '+consultZones.map(function(k){return ZL[k]}).join(', ')+'\n':'')+
+    'Имя: '+consult.name.trim()+'\nТелефон: '+consult.phone.trim()+
+    (consult.car.trim()?'\nАвтомобиль: '+consult.car.trim():'')+
+    (consult.time.trim()?'\nУдобное время для звонка: '+consult.time.trim():'');
+}
+
+function consultModal(s){
+  if(!consultOpen) return '';
+  var st=s.studio, tg=tgUrl(st), form=safeUrl(st.formUrl), body;
+  if(form){
+    body='<p class="small">Заполните короткую форму, и мастер перезвонит вам.</p><a class="btn primary wide" href="'+esc(form)+'" target="_blank" rel="noopener">Оставить заявку на звонок</a>';
+  } else if(consultText){
+    body='<div class="sent"><strong>Заявка готова</strong><p>Мы скопировали текст заявки. Откройте Telegram, вставьте его в чат с нами и отправьте. Мастер перезвонит вам.</p>'+
+      '<textarea class="f" id="c-out" rows="5" readonly>'+esc(consultText)+'</textarea>'+
+      '<div class="ctas">'+(tg?'<a class="btn primary" href="'+esc(tg)+'" target="_blank" rel="noopener">Открыть Telegram</a>':'')+
+      '<button class="btn" data-act="ccopy">Скопировать ещё раз</button><button class="btn" data-act="cedit">Изменить</button></div></div>';
+  } else {
+    body='<form id="cform" class="cform" novalidate>'+
+      '<label for="c-name">Ваше имя<input class="f" id="c-name" data-c="name" autocomplete="name" value="'+esc(consult.name)+'"></label>'+
+      '<label for="c-phone">Телефон<input class="f" id="c-phone" data-c="phone" type="tel" autocomplete="tel" placeholder="+375 __ ___-__-__" value="'+esc(consult.phone)+'"></label>'+
+      '<label for="c-car">Автомобиль (необязательно)<input class="f" id="c-car" data-c="car" placeholder="Марка, модель, год" value="'+esc(consult.car)+'"></label>'+
+      '<label for="c-time">Когда удобно позвонить (необязательно)<input class="f" id="c-time" data-c="time" placeholder="Например, после 18:00" value="'+esc(consult.time)+'"></label>'+
+      '<p class="err" role="alert">'+esc(consultErr)+'</p>'+
+      '<button class="btn primary wide" type="submit">Заказать обратный звонок</button></form>';
+  }
+  return '<div class="modal" data-act="cbackdrop"><div class="panel" role="dialog" aria-modal="true" aria-labelledby="c-title">'+
+    '<button class="x" data-act="cclose" aria-label="Закрыть">✕</button>'+
+    '<h2 id="c-title">Получить консультацию</h2>'+
+    '<p class="lead">Подскажем, какие элементы стоит защитить плёнкой, сколько это стоит и сколько займёт времени.</p>'+
+    (consultZones.length?'<p class="small"><b>Выбранные зоны:</b> '+esc(consultZones.map(function(k){return ZL[k]}).join(', '))+'</p>':'')+
+    (tg?'<a class="btn wide" href="'+esc(tg)+'" target="_blank" rel="noopener">Написать нам в Telegram</a><div class="or">или закажите обратный звонок</div>':'')+
+    body+'<p class="small">Или позвоните сами: <span style="user-select:all;font-weight:700;color:var(--ink)">'+esc(st.phone)+'</span></p></div></div>';
+}
+
+function render(){
+  var s=cur();
+  document.title=s.studio.name;
+  var mid=hero(s)+worksPage(s)+services(s);
+  app.innerHTML=ownerBar()+topbar(s)+mid+contacts(s)+consultModal(s)+lightbox(s);
+  document.body.style.overflow=(consultOpen||lb!=null)?'hidden':'';
+  if(focusNext){var f=document.getElementById(focusNext);focusNext=null;if(f)f.focus()}
+}
+
+function closeConsult(){consultOpen=false;consultErr='';if(consultText){consultText='';consult={name:'',phone:'',car:'',time:''}}render()}
+
+app.addEventListener('submit',function(e){
+  var id=e.target.id;
+  if(id==='bform'){
+    e.preventDefault();
+    if(!bookForm.name.trim()){bookErr='Укажите, как к вам обращаться.';focusNext='b-name';render();return}
+    if(bookForm.phone.replace(/\D/g,'').length<7){bookErr='Укажите номер телефона полностью, например +375 44 123-45-67.';focusNext='b-phone';render();return}
+    if(bookForm.email.trim()&&!EMAIL_RE.test(bookForm.email.trim())){bookErr='Проверьте адрес почты или оставьте поле пустым.';focusNext='b-email';render();return}
+    bookErr='';bookCode=genCode();bookText=msgFor(picked);copy(bookText,null);render();return;
+  }
+  if(id==='chkform'){
+    e.preventDefault();
+    chkRes={code:normCode(chkCode)};render();return;
+  }
+});
+
+app.addEventListener('submit',function(e){
+  if(e.target.id!=='cform') return;
+  e.preventDefault();
+  if(!consult.name.trim()){consultErr='Укажите, как к вам обращаться.';focusNext='c-name';render();return}
+  if(consult.phone.replace(/\D/g,'').length<7){consultErr='Укажите номер телефона полностью, например +375 44 123-45-67.';focusNext='c-phone';render();return}
+  consultErr='';consultText=consultMsg();copy(consultText,null);render();
+});
+
+document.addEventListener('keydown',function(e){
+  if(lb!=null){
+    if(e.key==='Escape'){lb=null;render()}
+    else if(e.key==='ArrowRight'){lbStep(1)}
+    else if(e.key==='ArrowLeft'){lbStep(-1)}
+    return}
+  if(e.key==='Escape'&&consultOpen)closeConsult();
+});
+
+function lbStep(d){var w=cur().works[lb.w];if(!w)return;var n=w.ids.length;lb.p=(lb.p+d+n)%n;render()}
+
+app.addEventListener('change',function(e){
+  var t=e.target;
+  if(t.id==='w-file')uploadFiles(t.files,null);
+  else if(t.dataset.wi!=null&&editing)uploadFiles(t.files,draft.works[+t.dataset.wi]);
+  else if(t.dataset.si!=null&&editing)uploadSvcImg(+t.dataset.si,t.files&&t.files[0]);
+  else if(t.dataset.zsvc!=null&&editing){var zv=draft.services[+t.dataset.zsvc];if(!zv)return;var zp=zv.zones.indexOf(t.value);
+    if(t.checked&&zp<0)zv.zones.push(t.value);if(!t.checked&&zp>=0)zv.zones.splice(zp,1);var y1=window.scrollY;render();window.scrollTo(0,y1)}
+  else if(t.dataset.zpick!=null&&editing){var pv=draft.services[+t.dataset.zpick];if(pv){pv.pick=t.checked;var y2=window.scrollY;render();window.scrollTo(0,y2)}}
+});
+
+function route(){
+  var h=location.hash.slice(1);
+  var el=h&&h!=='home'&&document.getElementById(h);if(el)el.scrollIntoView();else if(h==='home')window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+
+function copy(text,btn){
+  var done=function(){if(btn){var o=btn.textContent;btn.textContent='Скопировано';setTimeout(function(){btn.textContent=o},1500)}};
+  try{navigator.clipboard.writeText(text).then(done,function(){})}catch(e){}
+}
+
+function buildDoc(s){
+  var css=document.getElementById('css').textContent;
+  var js=document.getElementById('main').textContent;
+  var data=JSON.stringify(s).replace(/</g,'\\u003c');
+  var SC='scr'+'ipt';
+  return '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>'+RESET+'</style></head><body>'+
+    '<title>'+esc(s.studio.name)+'</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n'+FONTS+'\n<style id="css">'+css+'</style>\n<div id="app"></div>\n'+
+    '<'+SC+' type="application/json" id="state">'+data+'</'+SC+'>\n<'+SC+' id="main">'+js+'</'+SC+'>\n</body></html>';
+}
+
+app.addEventListener('input',function(e){
+  var el=e.target;
+  if(el.dataset.c){consult[el.dataset.c]=el.value;return}
+  if(el.dataset.b){bookForm[el.dataset.b]=el.value;return}
+  if(el.dataset.chk){chkCode=el.value;return}
+  if(el.dataset.cf){conf[el.dataset.cf]=el.value;return}
+  if(el.dataset.cfp){
+    var f=parseFields(el.value); if(!f.code&&!f.phone&&!f.name) return;
+    conf={code:f.code||conf.code,name:f.name||conf.name,phone:f.phone||conf.phone,email:f.email||conf.email,car:f.car||conf.car};
+    var sx=draft&&draft.slots[confirmIdx];
+    confErr=(sx&&f.when&&f.when.toLowerCase()!==(label(sx.d)+', '+fmtT(sx.t)).toLowerCase())?'Внимание: в заявке указано другое время: '+f.when+'.':'';
+    focusNext='cf-email';render();return}
+  if(!editing) return;
+  if(el.dataset.svc!=null){draft.services[+el.dataset.svc][el.dataset.k]=el.dataset.k==='items'?el.value.split(String.fromCharCode(10)).map(function(t){return t.trim()}).filter(Boolean):el.value}
+  else if(el.dataset.st){draft.studio[el.dataset.st]=el.value}
+  else if(el.dataset.w!=null){draft.works[+el.dataset.w][el.dataset.k]=el.value}
+});
+
+app.addEventListener('click',function(e){
+  var b=e.target.closest('[data-act]'); if(!b) return;
+  var a=b.dataset.act;
+  if(a==='lb'){lb={w:+b.dataset.i,p:0};render();return}
+  if(a==='lbbackdrop'){if(e.target===b){lb=null;render()}return}
+  if(a==='lbclose'){lb=null;render();return}
+  if(a==='lbprev'||a==='lbnext'){lbStep(a==='lbnext'?1:-1);return}
+  if(a==='lbgo'){lb.p=+b.dataset.j;render();return}
+  if(a==='zone'){var zk=b.dataset.z,zi=pickSel.indexOf(zk);if(zi>=0)pickSel.splice(zi,1);else pickSel.push(zk);var zy=window.scrollY;render();window.scrollTo(0,zy);return}
+  if(a==='consultzones'){consultZones=pickSel.slice();consultOpen=true;focusNext='c-name';render();return}
+  if(a==='consult'){consultZones=[];consultOpen=true;focusNext=safeUrl(cur().studio.formUrl)?null:'c-name';render();return}
+  if(a==='cbackdrop'){if(e.target===b)closeConsult();return}
+  if(a==='cclose'){closeConsult();return}
+  if(a==='ccopy'){copy(consultText,b);var o=document.getElementById('c-out');if(o)o.select();return}
+  if(a==='cedit'){consultText='';focusNext='c-name';render();return}
+  if(a==='bcopy'){copy(bookText,b);var bo=document.getElementById('b-out');if(bo)bo.select();return}
+  if(a==='bedit'){bookCode=null;focusNext='b-name';render();return}
+  if(a==='confopen'){confirmIdx=+b.dataset.i;confReq=null;
+    conf={code:'',email:'',name:'',phone:'',car:''};confErr='';focusNext='cf-paste';render();return}
+  if(a==='reqadd'){var r=parseReq(reqText,cur());
+    if(r.err){reqErr=r.err;render();return}
+    REQS=REQS.filter(function(q){return q.code!==r.code});REQS.push({code:r.code,d:r.d,t:r.t,name:r.name||'',phone:r.phone||'',email:r.email||'',car:r.car||''});
+    saveReqs();reqText='';reqErr='';status='Заявка '+r.code+' добавлена: у окошка '+label(r.d)+', '+fmtT(r.t)+' появилась кнопка «подтвердить».';render();return}
+  if(a==='reqdel'){REQS.splice(+b.dataset.i,1);saveReqs();render();return}
+  if(a==='confclose'){confirmIdx=null;confErr='';render();return}
+  if(a==='confirm'){doConfirm();return}
+  if(a==='pick'){picked={d:b.dataset.d,t:b.dataset.t};bookCode=null;bookErr='';render();var p=document.getElementById('picked');if(p)p.scrollIntoView({block:'nearest',behavior:'smooth'});return}
+  if(a==='copymsg'){copy(msgFor(picked),b);return}
+  if(a==='copyphone'){copy(STATE.studio.phone,b);return}
+  if(a==='edit'){draft=JSON.parse(JSON.stringify(STATE));editing=true;status='';render();return}
+  if(a==='cancel'){editing=false;draft=null;render();return}
+  if(!editing) return;
+  if(a==='toggle'){var x=draft.slots[+b.dataset.i];x.b=!x.b}
+  else if(a==='delslot'){draft.slots.splice(+b.dataset.i,1);confirmIdx=null}
+  else if(a==='unbook'){var ub=draft.slots[+b.dataset.i];if(ub){ub.b=false;delete ub.code}}
+  else if(a==='addslot'){var d=b.dataset.d,hs=document.getElementById('h-'+d),ms=document.getElementById('m-'+d);
+    if(!hs||!ms) return;
+    var t=hs.value+':'+ms.value;
+    if(!draft.slots.some(function(x){return x.d===d&&x.t===t})) draft.slots.push({d:d,t:t,b:false});
+    draft.slots.sort(byTime);confirmIdx=null}
+  else if(a==='addsvc'){draft.services.push(svcNorm({name:'Новая услуга',price:'от 0 BYN'}))}
+  else if(a==='delsvc'){draft.services.splice(+b.dataset.i,1)}
+  else if(a==='svcimgdel'){var sv=draft.services[+b.dataset.i];if(sv)sv.img=''}
+  else if(a==='delwork'){draft.works.splice(+b.dataset.i,1)}
+  else if(a==='pdel'){draft.works[+b.dataset.i].ids.splice(+b.dataset.j,1)}
+  else if(a==='pcover'){var I=draft.works[+b.dataset.i].ids,c=I.splice(+b.dataset.j,1)[0];I.unshift(c)}
+  else if(a==='wleft'||a==='wright'){var i=+b.dataset.i,j=i+(a==='wright'?1:-1),W=draft.works;if(j>=0&&j<W.length){var tmp=W[i];W[i]=W[j];W[j]=tmp}}
+  else if(a==='save'){save();return}
+  var y=window.scrollY;render();window.scrollTo(0,y);
+});
+
+function save(prefix){
+  if(uploading){status='Дождитесь окончания загрузки фото, потом сохраните.';render();return}
+  var oF=String(STATE.studio.film||'').trim(), nF=String(draft.studio.film||'').trim();
+  if(oF&&nF&&oF!==nF){var rp=function(x){return String(x||'').split(oF).join(nF)};draft.studio.tagline=rp(draft.studio.tagline);
+    draft.services.forEach(function(v){v.name=rp(v.name);v.listTitle=rp(v.listTitle);v.gift=rp(v.gift);v.note=rp(v.note);v.items=v.items.map(rp)});
+    draft.works.forEach(function(w){w.title=rp(w.title);w.desc=rp(w.desc)})}
+  var t=today();
+  draft.slots=draft.slots.filter(function(x){return x.d>=t}).sort(byTime);
+  confirmIdx=null;status=(typeof prefix==='string'?prefix:'')+'Сохраняем…';render();
+  ARTIFACT.publish(buildDoc(draft)).then(function(){status='Опубликовано';render()},function(err){
+    var c=err&&err.code;
+    status=c==='conflict'?'Страницу только что сохранили в другом окне. Она обновится, внесите правки ещё раз.':'Не получилось сохранить ('+(c||'ошибка')+'). Попробуйте ещё раз.';
+    render();
+  });
+}
+
+render();
+if(location.hash&&location.hash!=="#home")setTimeout(route,0);
+
+if(window.claude&&window.claude.use){
+  Promise.all([window.claude.use('artifact'),window.claude.use('user'),window.claude.use('assets')]).then(function(r){
+    var art=r[0],user=r[1];
+    if(!art||!user) return;
+    return user.canEdit().then(function(ok){if(ok){ARTIFACT=art;ASSETS=r[2]||null;render()}});
+  }).catch(function(){});
+}
+})();
+</script>
+</body>
+</html>
